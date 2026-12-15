@@ -1,0 +1,17 @@
+php-clean-architecture:
+  - levels:
+    - entities:
+        path: './app/Entities'
+        namespace: 'App\Entities'
+    - repositories:
+        path: './app/Repositories'
+        namespace: 'App\Repositories'
+    - use_cases:
+        path: './app/UseCases'
+        namespace: 'App\UseCases'
+    - controllers:
+        path: './app/Http/Controllers'
+        namespace: 'App\Http\Controllers'
+    - services:
+        path: './app/Services'
+        namespace: 'App\Services'
